@@ -1,6 +1,8 @@
-VAWK
 Visual Ansi Widget Kit
 Static-flavored TUI framework
+
+--------------------------------------------------------------------------------
+VAWK
 
 [Introduction]
 English: README.txt
